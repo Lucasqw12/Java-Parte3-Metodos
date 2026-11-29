@@ -1,7 +1,7 @@
-# JavaBasicoParte3_Metodos
+# Java-Parte3-Metodos
 
-Exercícios e conceitos sobre métodos, parâmetros, retorno, escopo e modularização do zero ao avançado em Java.
+Estudo aprofundado sobre criação e organização de métodos em Java, abordando passagem de parâmetros, tipos de retorno, escopo de variáveis e modularização.
 
-## 📄 Conteúdo
-- Exercícios práticos em Java
-- Apostila de referência: `Java_Basico_Parte_3_Metodos_Do_Zero_Ao_Avancado.pdf`
+## 🛠️ Material incluído
+- Códigos de prática desenvolvidos em Java
+- Apostila completa do tema: `Java_Basico_Parte_3_Metodos_Do_Zero_Ao_Avancado.pdf`
